@@ -3,7 +3,8 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 🎓 Recent Information Science & Engineering (ISE) graduate passionate about software development and problem-solving.
+- 🤖 Currently exploring Artificial Intelligence, Generative AI, LLMs and AI-powered automation.
 
 ## 📊 GitHub Stats
 
