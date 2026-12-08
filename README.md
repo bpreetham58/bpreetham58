@@ -5,6 +5,7 @@
 ## 📌 About Me
 - 🎓 Recent Information Science & Engineering (ISE) graduate passionate about software development and problem-solving.
 - 🤖 Currently exploring Artificial Intelligence, Generative AI, LLMs and AI-powered automation.
+- 🌐 Explore my work: [Portfolio](https://portfolio-alpha-nine-d4o4dycod7.vercel.app/)
 
 ## 📊 GitHub Stats
 
